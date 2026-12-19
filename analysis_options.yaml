@@ -1,0 +1,17 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    # Prototype kept for reference only: it imports package:http, which is not
+    # a dependency. Port it into lib/ instead of compiling it here.
+    - docs/**
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+
+  errors:
+    invalid_annotation_target: ignore
+
+linter:
+  rules:
+    - prefer_single_quotes
+    - require_trailing_commas
